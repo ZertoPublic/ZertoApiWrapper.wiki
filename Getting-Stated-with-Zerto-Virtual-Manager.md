@@ -1,14 +1,13 @@
 ## Getting Started
 
-Place the folder and contents on your hard drive in a location known to you. From there run the following command to import the module into your session:
+This module can be installed directly from the [PowerShell Gallery](https://www.powershellgallery.com/packages/ZertoApiWrapper) with the following command.
 
 ```PowerShell
-PS C:\>Import-Module <path>\ZertoApiWrapper\ZertoApiWrapper\ZertoApiWrapper.psd1 -force
+PS> Install-Module -name ZertoApiWrapper
 ```
+Now when ever you use a ZertoApiWrapper command, the module will automatically load.
 
-This will import the module into your current session and make the function available to you use and test.
-
-### Connecting to a ZVM
+### Connecting to a Zerto Virtal Manager
 
 Before any of the functions will work, you will need to connect to a Zerto Virtual Manager server. To do this you will use the `Connect-ZertoServer` function passing in a Server Name or IP address of the Zerto Virtual Manager. If you are using a non-standard port, you will need to provide that as well with the `-zertoPort` parameter. You will also need to supply credentials to authenticate against the Zerto Virtual Manager. If credentials are not provided, the user will be prompted for a username and password.
 
