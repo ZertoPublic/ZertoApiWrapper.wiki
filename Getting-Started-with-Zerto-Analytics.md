@@ -1,12 +1,10 @@
 ## Getting Started
 
-Place the folder and contents on your hard drive in a location known to you. From there run the following command to import the module into your session:
-
+This module can be installed directly from the [PowerShell Gallery](https://www.powershellgallery.com/packages/ZertoApiWrapper) with the following command.
 ```PowerShell
-PS C:\>Import-Module <path>\ZertoApiWrapper\ZertoApiWrapper\ZertoApiWrapper.psm1 -force
+PS> Install-Module -name ZertoApiWrapper
 ```
-
-This will import the module into your current session and make the function available to you use and test.
+Now when ever you use a Zerto Analytics command, the module will automatically load.
 
 ### Connecting to a Zerto Analytics
 
